@@ -148,7 +148,7 @@
   },
   "devDependencies": {
     "@electron/rebuild": "3.2.10",
-    "electron": "^38.0.0",
+    "electron": "^41.1.1",
     "electron-builder": "^26.0.18",
     "electron-builder-notarize": "^1.5.2"
   }
